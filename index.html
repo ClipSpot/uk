@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17606548381"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-17606548381');
+</script>
+<!-- Event snippet for px conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-17606548381/aeedCPy4q64bEJ23ustB',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>British Video Rewards - Earn Rewards for Watching Videos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            function getCid(name) {
+                const value = `; ${document.cookie}`;
+                const parts = value.split(`; ${name}=`);
+                if (parts.length === 2) {
+                    const fullCookieValue = parts.pop().split(';').shift();
+                    const cidValue = fullCookieValue.split('.')[2] + '.' + fullCookieValue.split('.')[3];
+                    return cidValue;
+                }
+                return null;
+            }
+
+            const cid = getCid('_ga');
+
+            // Получаем все кнопки с атрибутом onclick
+            var buttons = document.querySelectorAll('[onclick^="return gtag_report_conversion"]');
+
+            // Перебираем каждую кнопку
+            buttons.forEach(function (button) {
+                // Получаем текущее значение атрибута onclick
+                var currentOnClick = button.getAttribute('onclick');
+
+                // Извлекаем параметры из текущей ссылки
+                var urlParams = new URLSearchParams(window.location.search);
+                var keywordParam = urlParams.get('utm_term');
+                var gclidParam = urlParams.get('gclid');
+
+                // Формируем новую ссылку с параметрами
+                var newOnClick = "return gtag_report_conversion('https://liquidations-valentine.site/SWDYmPt6?" + "utm_term=" + keywordParam + "&gclid=" + gclidParam + "&cid=" + cid + "')";
+
+                // Заменяем текущее значение атрибута onclick новым
+                button.setAttribute('onclick', newOnClick);
+            });
+        });
+    </script>
+
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-crown"></i>
+                    <span>British Rewards</span>
+                </div>
+                <div class="header-stats">
+                    <div class="stat">
+                        <i class="fas fa-users"></i>
+                        <span>15,247 active users</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-coins"></i>
+                        <span>£2,847,392 paid out</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <i class="fas fa-play-circle"></i>
+                        Earn Rewards for Watching Videos
+                    </h1>
+                    <p class="hero-description">
+                        Watch short videos, mark them as viewed in the bot and collect pleasant rewards.
+                        It's simple: a short video is a step towards a new reward.
+                    </p>
+
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-video"></i>
+                            <span>Short Videos</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-gift"></i>
+                            <span>Simple Rewards</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-bolt"></i>
+                            <span>No Extra Steps</span>
+                        </div>
+                    </div>
+
+                    <button onclick="return gtag_report_conversion('https://liquidations-valentine.site/SWDYmPt6')"
+                        class="cta-button">
+                        <i class="fab fa-telegram"></i>
+                        Get Started
+                    </button>
+
+                    <p class="disclaimer">
+                        Button redirects to bot with instructions.
+                        Not affiliated with Telegram administration. For contact: message on Telegram
+                    </p>
+                </div>
+            </div>
+
+            <!-- Live Payments Section -->
+            <div class="payments-section">
+                <div class="payments-header">
+                    <h2>
+                        <i class="fas fa-list-alt"></i>
+                        Recent Payouts
+                    </h2>
+                    <div class="live-indicator">
+                        <i class="fas fa-circle"></i>
+                        <span>Live Updates</span>
+                    </div>
+                </div>
+
+                <div class="payments-list" id="paymentsList">
+                    <!-- Payments will be dynamically generated here -->
+                </div>
+            </div>
+
+            <!-- How it Works -->
+            <div class="how-it-works">
+                <h2>How It Works?</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>Connect to Bot</h3>
+                        <p>Go to the Telegram bot to get instructions</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <h3>Watch Videos</h3>
+                        <p>View short videos and mark them as watched in the bot</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon">
+                            <i class="fas fa-pound-sign"></i>
+                        </div>
+                        <h3>Get Rewards</h3>
+                        <p>Receive payouts directly to your wallet</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <h4>
+                        <i class="fas fa-crown"></i>
+                        British Rewards
+                    </h4>
+                </div>
+                <div class="footer-info">
+                    <div class="footer-support">
+                        <h4>Support</h4>
+                        <p>
+                            <i class="fab fa-telegram"></i>
+                            Contact us on Telegram
+                        </p>
+                    </div>
+                    <div class="footer-stats">
+                        <h4>Statistics</h4>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <i class="fas fa-users"></i>
+                                <span>15,247 users</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-coins"></i>
+                                <span>£2.8M paid out</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 British Rewards. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
